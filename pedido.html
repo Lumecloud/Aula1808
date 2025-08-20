@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+  <!--Menu-->
+    <div class="collapse" id="navbarToggleExternalContent" data-bs-theme="dark">
+  <div class="bg-dark p-4">
+    <h5 class="text-body-emphasis h4">Pedido</h5>
+    <span class="text-body-secondary">Sanduíche</span>
+  </div>
+</div>
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+</nav>
+
+<!--Card Levar/Comer no local-->
+<div class="container d-flex justify-content-center gap-5 mt-5">
+   <input type="radio" id="levar" name="Local">
+  <div class="card" style="width: 18rem;">
+    <img src="sacola.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Levar</h5>
+    </div>
+  </div>
+   <input type="radio" id="comer" name="Local">
+  <div class="card" style="width: 18rem;">
+    <img src="bandeja.avif" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Comer aqui</h5>
+    </div>
+  </div>
+</div>
+
+<!--Card Tipo de pão-->
+<br>
+<h2 style="text-align:center" class="justify-content-center">Selecione o tipo de pão:</h2>
+<div class="container d-flex justify-content-center gap-5 mt-5">
+   <input type="radio" id="brioche" name="Pao">
+  <div class="card" style="width: 18rem;">
+    <img src="brioche.webp" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Brioche</h5>
+    </div>
+  </div>
+   <input type="radio" id="australiano" name="Pao">
+  <div class="card" style="width: 18rem;">
+    <img src="australiano.webp" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Australiano</h5>
+    </div>
+  </div>
+</div>
+
+<!--Card Tipo proteína-->
+<br>
+<h2 style="text-align:center" class="justify-content-center">Selecione a proteína:</h2>
+<div class="container d-flex justify-content-center gap-5 mt-5">
+   <input type="radio" id="frango" name="proteina">
+  <div class="card" style="width: 18rem;">
+    <img src="frango.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Carne</h5>
+    </div>
+  </div>
+   <input type="radio" id="carne" name="proteina">
+  <div class="card" style="width: 18rem;">
+    <img src="carne.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Frango</h5>
+    </div>
+  </div>
+   <input type="radio" id="soja" name="proteina">
+  <div class="card" style="width: 18rem;">
+    <img src="soja.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Soja</h5>
+    </div>
+  </div>
+</div>
+
+<!--Card Tipo Queijo-->
+<br>
+<h2 style="text-align:center" class="justify-content-center">Selecione o queijo:</h2>
+<div class="container d-flex justify-content-center gap-5 mt-5">
+  <input type="radio" id="cheddar" name="queijo">
+  <div class="card" style="width: 18rem;">
+    <img src="cheddar.jpeg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Cheddar</h5>
+    </div>
+  </div>
+  <input type="radio" id="catupiry" name="queijo">
+  <div class="card" style="width: 18rem;">
+    <img src="catupiry.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Catupiry</h5>
+    </div>
+  </div>
+</div>
+
+<!--Card Tipo vegetais-->
+<br>
+<h2 style="text-align:center" class="justify-content-center">Selecione os Vegetais:</h2>
+<div class="container d-flex justify-content-center gap-5 mt-5">
+  <input type="checkbox" id="alface" name="vegetal">
+  <div class="card" style="width: 18rem;">
+    <img src="alface.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Alface</h5>
+    </div>
+  </div>
+  <input type="checkbox" id="tomate" name="vegetal">
+  <div class="card" style="width: 18rem;">
+    <img src="tomate.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Catupiry</h5>
+    </div>
+  </div>
+  <input type="checkbox" id="cebola" name="vegetal">
+  <div class="card" style="width: 18rem;">
+    <img src="cebola.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Cebola Caramelizada</h5>
+    </div>
+  </div>
+</div>
+
+<!--Card Tipo Molhos-->
+<br>
+<h2 style="text-align:center" class="justify-content-center">Selecione os Molhos:</h2>
+<div class="container d-flex justify-content-center gap-5 mt-5">
+  <input type="checkbox" id="ketchup" name="molho">
+  <div class="card" style="width: 18rem;">
+    <img src="ketchup.webp" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Ketchup</h5>
+    </div>
+  </div>
+  <input type="checkbox" id="maionese" name="molho">
+  <div class="card" style="width: 18rem;">
+    <img src="maionese.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Maionese de bacon</h5>
+    </div>
+  </div>
+  <input type="checkbox" id="mostarda" name="molho">
+  <div class="card" style="width: 18rem;">
+    <img src="mostarda.webp" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Mostarda</h5>
+    </div>
+  </div>
+</div>
+
+<!--Card Tipo pagamento-->
+<br>
+<h2 style="text-align:center" class="justify-content-center">Selecione o tipo de pagamento:</h2>
+<div class="container d-flex justify-content-center gap-5 mt-5">
+  <input type="radio" id="pix" name="pagamento">
+  <label for="pix">Pix</label><br>
+  <input type="radio" id="cartao" name="pagamento">
+  <label for="cartao">Cartão</label><br>
+</div>
+<div>
+<br>
+<br>
+<!-- Botão centralizado -->
+<div class="d-flex justify-content-center mt-4">
+  <a class="btn btn-outline-primary" href="home.html" role="button">Ir para Resumo</a>
+</div>
+<br>
+<br>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
